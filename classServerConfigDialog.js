@@ -34,7 +34,7 @@ var classServerConfigDialog =
     [ "toggleDefaultLockToScreenState", "classServerConfigDialog.html#a34a8ff304009519ea29bce03db9a5ad2", null ],
     [ "toggleExternalConfig", "classServerConfigDialog.html#ad4e49ef8a8cd36ed27596c460cd3f773", null ],
     [ "toggleHeartbeat", "classServerConfigDialog.html#a799279161b343bd54c11096890d9f995", null ],
-    [ "toggleLockToScreen", "classServerConfigDialog.html#aee115db41f74f59c6dae066d9c510892", null ],
+    [ "toggleLockToComputer", "classServerConfigDialog.html#aaeb0449187aaed618caabfbccd346af4", null ],
     [ "toggleProtocol", "classServerConfigDialog.html#a1b38fa6ba76bc030ea79165d28269739", null ],
     [ "toggleRelativeMouseMoves", "classServerConfigDialog.html#ab3da2163c7209b185454d098b008112b", null ],
     [ "toggleSwitchDelay", "classServerConfigDialog.html#a8e088fc7f66d30f21fd710916247f9d3", null ],

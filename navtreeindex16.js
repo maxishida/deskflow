@@ -1,12 +1,5 @@
 var NAVTREEINDEX16 =
 {
-"classUnicode.html#a6cf183d92569cbd9d50211908810ffec":[6,0,242,3],
-"classUnicode.html#a7ce4b7916c31ff9b06aa3936dd53bc5c":[6,0,242,1],
-"classUnknownClientException.html":[6,0,243],
-"classUnknownClientException.html#ab4a8bc47fd62951e6f7c1cdc325a5b09":[6,0,243,3],
-"classUnknownClientException.html#ac7609989daccff293c204c39204fd954":[6,0,243,1],
-"classUnknownClientException.html#ad2020a088749677f2e636cba876a23d0":[6,0,243,0],
-"classUnknownClientException.html#ae89842e669a44aaa2cd0a882d8a7dbdf":[6,0,243,2],
 "classVersionChecker.html":[6,0,244],
 "classVersionChecker.html#a1fc73b7fe6ac155ed9a69fb91315d56a":[6,0,244,2],
 "classVersionChecker.html#a39ccb925a6aab949adc6248bda078293":[6,0,244,0],
@@ -249,5 +242,12 @@ var NAVTREEINDEX16 =
 "classXWindowsScreen.html#ab2081f805c4225a52a529f2552936086":[6,0,259,3],
 "classXWindowsScreen.html#ab4024495e489c5429fc709b9668677f8":[6,0,259,8],
 "classXWindowsScreen.html#abe8e659ae73b4a16f6dbd04c4cbc5c71":[6,0,259,34],
-"classXWindowsScreen.html#ac505509005f68909a31d73a7f5e9dd47":[6,0,259,6]
+"classXWindowsScreen.html#ac505509005f68909a31d73a7f5e9dd47":[6,0,259,6],
+"classXWindowsScreen.html#ac62d6b5b8242feb2819086a550d23836":[6,0,259,9],
+"classXWindowsScreen.html#acd8d3403716eebd6b877f3940d2712bb":[6,0,259,11],
+"classXWindowsScreen.html#adebd866d00c93789888ed2fdef89b58f":[6,0,259,28],
+"classXWindowsScreen.html#ae63168f2ac727cbbb96cf63a9313ba86":[6,0,259,32],
+"classXWindowsScreen.html#ae9b5912820f97b4ed0edcfa6405608bc":[6,0,259,14],
+"classXWindowsScreen.html#af0af20f62ff51b6bb250011ad592593c":[6,0,259,17],
+"classXWindowsScreen.html#af1e7f83220b4a34343af344c009f9b21":[6,0,259,20]
 };

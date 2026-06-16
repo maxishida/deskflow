@@ -27,7 +27,7 @@ var searchData=
   ['hasscreens_24',['HasScreens',['../namespaceSettingsKeys.html#a4d65d852907e82b8c58b1e5219c02e85',1,'SettingsKeys']]],
   ['havescreens_25',['haveScreens',['../classAction.html#a00196def802cadd57256eff068ae163e',1,'Action']]],
   ['header_26',['Header',['../classXWindowsClipboard.html#ab045f67769edfb0b2e262cc5cab82cf3abf50d5e661106d0abe925af3c2e6f7e7',1,'XWindowsClipboard']]],
-  ['heartbeat_27',['heartbeat',['../classServerConfig.html#ad3b599bd08a258a8b7cb960ce00e8c87',1,'ServerConfig']]],
+  ['heartbeat_27',['Heartbeat',['../structSettings_1_1Server.html#afbe70584a3a8e6ce4e9b6008f5d93efa',1,'Settings::Server']]],
   ['help_28',['help',['../classCoreArgParser.html#aeea629c5cb12497501a151275327f65b',1,'CoreArgParser']]],
   ['helpoption_29',['helpOption',['../structCoreArgs.html#af596e33bb54c0b63d633ae0ed47d3658',1,'CoreArgs']]],
   ['helptext_30',['helpText',['../classCoreArgParser.html#a63cb88b7b66c588a6e040502583bec12',1,'CoreArgParser']]],

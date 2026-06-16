@@ -142,15 +142,15 @@ var NAVTREEINDEX =
 "classMSWindowsScreen.html#a3eb0a27687fab4beded9e48c65b71ad7",
 "classOSXUchrKeyResource.html#a6a74fddd74f2c0e4882aa3659c5ae5a4",
 "classScreenSetupModel.html#ad940770e28d0c34fc632025d6b614a2d",
-"classSettings.html#ae4b815a70e84d0dd40b295cb1d0d6a9d",
-"classUnicode.html#a6cf183d92569cbd9d50211908810ffec",
-"classXWindowsScreen.html#ac62d6b5b8242feb2819086a550d23836",
-"classdeskflow_1_1KeyMap.html#aa20482dc7cf49a36c89397da1d3001ec",
-"classdeskflow_1_1gui_1_1CoreProcess.html#a3da8510b96ea0915afb70462649dc2d4",
-"classdeskflow_1_1server_1_1Config.html#afb04dc32eaa76da1b5a2c303b516c24e",
-"functions_func_g.html",
-"namespacedeskflow.html#a34787a880fd439e02383f336665d7bc2a55a9a46b4d6ca6c6cdca12c1361ff1aa",
-"structIScreen_1_1ClipboardInfo.html#a7738ad80c618ba7007173d8bd0f23969"
+"classSettingsDialog.html#aa5b8beee34cdf30792233744634512ee",
+"classVersionChecker.html",
+"classXWindowsScreen.html#af5ca0d5985bd70d8c26057fd901ced61",
+"classdeskflow_1_1KeyMap.html#ac1b0865a0290f573a81de0aaf073ecf6",
+"classdeskflow_1_1gui_1_1CoreProcess.html#a7e71f9782c34b927045af276d0e3f11f",
+"classdeskflow_1_1server_1_1ConfigReadContext.html#a29387f1ea56d5f6faf208020d290746f",
+"functions_func_n.html",
+"namespacedeskflow.html#a34787a880fd439e02383f336665d7bc2a731395388d62cd6067648dea2768653d",
+"structKeyModifierNameMapEntry.html#ae232c911f35b2236be83ab93888d3e08"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -24,7 +24,7 @@ var searchData=
   ['toggledefaultlocktoscreenstate_21',['toggleDefaultLockToScreenState',['../classServerConfigDialog.html#a34a8ff304009519ea29bce03db9a5ad2',1,'ServerConfigDialog']]],
   ['toggleexternalconfig_22',['toggleExternalConfig',['../classServerConfigDialog.html#ad4e49ef8a8cd36ed27596c460cd3f773',1,'ServerConfigDialog']]],
   ['toggleheartbeat_23',['toggleHeartbeat',['../classServerConfigDialog.html#a799279161b343bd54c11096890d9f995',1,'ServerConfigDialog']]],
-  ['togglelocktoscreen_24',['toggleLockToScreen',['../classServerConfigDialog.html#aee115db41f74f59c6dae066d9c510892',1,'ServerConfigDialog']]],
+  ['togglelocktocomputer_24',['toggleLockToComputer',['../classServerConfigDialog.html#aaeb0449187aaed618caabfbccd346af4',1,'ServerConfigDialog']]],
   ['togglemode_25',['toggleMode',['../classFingerprintPreview.html#ac5d86965ea349122495cefbe634108ab',1,'FingerprintPreview']]],
   ['toggleprotocol_26',['toggleProtocol',['../classServerConfigDialog.html#a1b38fa6ba76bc030ea79165d28269739',1,'ServerConfigDialog']]],
   ['togglerelativemousemoves_27',['toggleRelativeMouseMoves',['../classServerConfigDialog.html#ab3da2163c7209b185454d098b008112b',1,'ServerConfigDialog']]],

@@ -20,12 +20,11 @@ var searchData=
   ['haslocktoscreenaction_17',['hasLockToScreenAction',['../classdeskflow_1_1server_1_1Config.html#af224d470299368ce6f10fff62bbef68d',1,'deskflow::server::Config']]],
   ['hasneighbor_18',['hasNeighbor',['../classdeskflow_1_1server_1_1Config.html#a2a8890541580510eac45522b20b15df2',1,'deskflow::server::Config::hasNeighbor(const std::string &amp;, Direction) const'],['../classdeskflow_1_1server_1_1Config.html#a8f6b0548e7bd3c6f768577d4cf11c040',1,'deskflow::server::Config::hasNeighbor(const std::string &amp;, Direction, float start, float end) const']]],
   ['havescreens_19',['haveScreens',['../classAction.html#a00196def802cadd57256eff068ae163e',1,'Action']]],
-  ['heartbeat_20',['heartbeat',['../classServerConfig.html#ad3b599bd08a258a8b7cb960ce00e8c87',1,'ServerConfig']]],
-  ['help_21',['help',['../classCoreArgParser.html#aeea629c5cb12497501a151275327f65b',1,'CoreArgParser']]],
-  ['helptext_22',['helpText',['../classCoreArgParser.html#a63cb88b7b66c588a6e040502583bec12',1,'CoreArgParser']]],
-  ['hide_23',['hide',['../classMainWindow.html#a3c9e6940d44970aee2e791efbaecb0c9',1,'MainWindow']]],
-  ['hotkey_24',['Hotkey',['../classHotkey.html#abe326f7aa81e9e39d2e9a36a91dab84c',1,'Hotkey']]],
-  ['hotkey_25',['hotkey',['../classHotkeyDialog.html#a6b6efc14d6a365207f9f15fb9fd5fad0',1,'HotkeyDialog::hotkey() const'],['../classHotkeyDialog.html#ad5374fed612267e9313fc138a20b29d2',1,'HotkeyDialog::hotkey()']]],
-  ['hotkeydialog_26',['HotkeyDialog',['../classHotkeyDialog.html#a33f2892f4ab72ff7de0afb4c439b5125',1,'HotkeyDialog']]],
-  ['hotkeys_27',['hotkeys',['../classServerConfig.html#a39ecfa64d36010361187b8f12726ccb8',1,'ServerConfig']]]
+  ['help_20',['help',['../classCoreArgParser.html#aeea629c5cb12497501a151275327f65b',1,'CoreArgParser']]],
+  ['helptext_21',['helpText',['../classCoreArgParser.html#a63cb88b7b66c588a6e040502583bec12',1,'CoreArgParser']]],
+  ['hide_22',['hide',['../classMainWindow.html#a3c9e6940d44970aee2e791efbaecb0c9',1,'MainWindow']]],
+  ['hotkey_23',['Hotkey',['../classHotkey.html#abe326f7aa81e9e39d2e9a36a91dab84c',1,'Hotkey']]],
+  ['hotkey_24',['hotkey',['../classHotkeyDialog.html#a6b6efc14d6a365207f9f15fb9fd5fad0',1,'HotkeyDialog::hotkey() const'],['../classHotkeyDialog.html#ad5374fed612267e9313fc138a20b29d2',1,'HotkeyDialog::hotkey()']]],
+  ['hotkeydialog_25',['HotkeyDialog',['../classHotkeyDialog.html#a33f2892f4ab72ff7de0afb4c439b5125',1,'HotkeyDialog']]],
+  ['hotkeys_26',['hotkeys',['../classServerConfig.html#a39ecfa64d36010361187b8f12726ccb8',1,'ServerConfig']]]
 ];
