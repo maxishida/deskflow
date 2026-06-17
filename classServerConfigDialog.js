@@ -31,7 +31,7 @@ var classServerConfigDialog =
     [ "toggleCornerBottomRight", "classServerConfigDialog.html#aba86a78e3c4ffe4e0fbcf2410a8637b3", null ],
     [ "toggleCornerTopLeft", "classServerConfigDialog.html#a3057ab0dda1af74a23459bda6b968ec5", null ],
     [ "toggleCornerTopRight", "classServerConfigDialog.html#abc36030df59d58b0201d53db7b2009dc", null ],
-    [ "toggleDefaultLockToScreenState", "classServerConfigDialog.html#a34a8ff304009519ea29bce03db9a5ad2", null ],
+    [ "toggleDefaultLockToComputerState", "classServerConfigDialog.html#a3785d8a6e4f53a724d762b1c496008ef", null ],
     [ "toggleExternalConfig", "classServerConfigDialog.html#ad4e49ef8a8cd36ed27596c460cd3f773", null ],
     [ "toggleHeartbeat", "classServerConfigDialog.html#a799279161b343bd54c11096890d9f995", null ],
     [ "toggleLockToComputer", "classServerConfigDialog.html#aaeb0449187aaed618caabfbccd346af4", null ],

@@ -53,7 +53,7 @@ var searchData=
   ['togglecornerbottomright_50',['toggleCornerBottomRight',['../classServerConfigDialog.html#aba86a78e3c4ffe4e0fbcf2410a8637b3',1,'ServerConfigDialog']]],
   ['togglecornertopleft_51',['toggleCornerTopLeft',['../classServerConfigDialog.html#a3057ab0dda1af74a23459bda6b968ec5',1,'ServerConfigDialog']]],
   ['togglecornertopright_52',['toggleCornerTopRight',['../classServerConfigDialog.html#abc36030df59d58b0201d53db7b2009dc',1,'ServerConfigDialog']]],
-  ['toggledefaultlocktoscreenstate_53',['toggleDefaultLockToScreenState',['../classServerConfigDialog.html#a34a8ff304009519ea29bce03db9a5ad2',1,'ServerConfigDialog']]],
+  ['toggledefaultlocktocomputerstate_53',['toggleDefaultLockToComputerState',['../classServerConfigDialog.html#a3785d8a6e4f53a724d762b1c496008ef',1,'ServerConfigDialog']]],
   ['toggleexternalconfig_54',['toggleExternalConfig',['../classServerConfigDialog.html#ad4e49ef8a8cd36ed27596c460cd3f773',1,'ServerConfigDialog']]],
   ['toggleheartbeat_55',['toggleHeartbeat',['../classServerConfigDialog.html#a799279161b343bd54c11096890d9f995',1,'ServerConfigDialog']]],
   ['togglekey_56',['ToggleKey',['../structActionDialog_1_1ActionTypes.html#aa937c73ac9f429ee0ec73e95a2c263df',1,'ActionDialog::ActionTypes']]],
