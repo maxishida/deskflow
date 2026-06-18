@@ -129,10 +129,10 @@ var NAVTREEINDEX =
 [
 "AboutDialog_8cpp.html",
 "DeskflowException_8h.html",
-"KeyTypes_8h.html#a375c062c48f1e029279c21616d1b9acd",
-"MSWindowsDesks_8cpp.html#a84a38b724e9981393f2e9fee955a3bda",
-"OSXKeyState_8cpp.html#a5d80ee8e879186619558806ad996f98d",
-"Stopwatch_8h.html",
+"KeyTypes_8h.html#a32ef4b8c6fd9636322655e4376cbc8ef",
+"MSWindowsDesks_8cpp.html#a82170759008868615bb94ecf4503fa9e",
+"OSXKeyState_8cpp.html#a4b0ad8af86e283641f771684ed7ab7b9",
+"StatusBar_8cpp.html",
 "classAppUtilUnix.html#ae67c326a965f9af4a61ca531a3f2c314",
 "classArchNetworkWinsock.html#ad8a39ba26fb41058ae18b7168ec5f9cf",
 "classClientProxy1__3.html#a3b1f7c3c5048c2fda127f97512589221",
@@ -144,13 +144,13 @@ var NAVTREEINDEX =
 "classScreenSetupModel.html#ad940770e28d0c34fc632025d6b614a2d",
 "classSettingsDialog.html#aa5b8beee34cdf30792233744634512ee",
 "classVersionChecker.html",
-"classXWindowsScreen.html#af5ca0d5985bd70d8c26057fd901ced61",
-"classdeskflow_1_1KeyMap.html#ac1b0865a0290f573a81de0aaf073ecf6",
-"classdeskflow_1_1gui_1_1CoreProcess.html#a7e71f9782c34b927045af276d0e3f11f",
-"classdeskflow_1_1server_1_1ConfigReadContext.html#a29387f1ea56d5f6faf208020d290746f",
-"functions_func_n.html",
-"namespacedeskflow.html#a34787a880fd439e02383f336665d7bc2a731395388d62cd6067648dea2768653d",
-"structKeyModifierNameMapEntry.html#ae232c911f35b2236be83ab93888d3e08"
+"classXWindowsUtil.html#aa225a3a10a43d139294773550eb65840",
+"classdeskflow_1_1KeyMap.html#aa20482dc7cf49a36c89397da1d3001ec",
+"classdeskflow_1_1gui_1_1CoreProcess.html",
+"classdeskflow_1_1server_1_1Config.html#aed92ec45c378daa80ff3cf1745418cc3",
+"functions_c.html",
+"namespacedeskflow.html#a34787a880fd439e02383f336665d7bc2a0ae6e170e568c20bb7238c4c97737050",
+"structFingerprint.html#a082356b171885eb6320845bc889227b4"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

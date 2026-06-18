@@ -1,0 +1,60 @@
+<map id="src/lib/platform/PortalClipboard.cpp" name="src/lib/platform/PortalClipboard.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1106,5,1332,30"/>
+<area shape="rect" id="Node000002" href="$PortalClipboard_8h.html" title=" " alt="" coords="169,78,342,103"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1106,30,358,84,357,79,1106,25"/>
+<area shape="rect" id="Node000008" href="$Log_8h.html" title=" " alt="" coords="649,78,734,103"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1104,31,942,53,750,80,749,75,942,47,1109,30"/>
+<area shape="rect" id="Node000014" href="$EiClipboard_8h.html" title=" " alt="" coords="444,78,594,103"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="1103,32,610,83,610,77,1108,29"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="758,78,819,103"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="1120,31,990,52,835,80,834,75,989,47,1125,30"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="842,78,895,103"/>
+<area shape="poly" id="edge19_Node000001_Node000017" title=" " alt="" coords="1145,31,1040,53,911,80,910,75,1039,48,1150,30"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="919,78,986,103"/>
+<area shape="poly" id="edge20_Node000001_Node000018" title=" " alt="" coords="1178,30,1002,79,1000,74,1173,31"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="1011,78,1076,103"/>
+<area shape="poly" id="edge21_Node000001_Node000019" title=" " alt="" coords="1193,30,1087,74,1086,69,1188,31"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="1100,78,1210,103"/>
+<area shape="poly" id="edge22_Node000001_Node000020" title=" " alt="" coords="1211,29,1177,69,1174,64,1206,32"/>
+<area shape="rect" id="Node000021" title=" " alt="" coords="1234,78,1335,103"/>
+<area shape="poly" id="edge23_Node000001_Node000021" title=" " alt="" coords="1231,28,1266,67,1261,66,1229,33"/>
+<area shape="rect" id="Node000022" title=" " alt="" coords="1358,78,1411,103"/>
+<area shape="poly" id="edge24_Node000001_Node000022" title=" " alt="" coords="1247,28,1347,72,1341,72,1246,33"/>
+<area shape="rect" id="Node000023" title=" " alt="" coords="1435,78,1502,103"/>
+<area shape="poly" id="edge25_Node000001_Node000023" title=" " alt="" coords="1261,28,1423,76,1418,75,1260,33"/>
+<area shape="rect" id="Node000024" title=" " alt="" coords="1526,78,1579,103"/>
+<area shape="poly" id="edge26_Node000001_Node000024" title=" " alt="" coords="1285,28,1514,78,1509,78,1285,33"/>
+<area shape="rect" id="Node000025" title=" " alt="" coords="1603,78,1657,103"/>
+<area shape="poly" id="edge27_Node000001_Node000025" title=" " alt="" coords="1313,28,1440,47,1590,77,1585,77,1439,52,1313,33"/>
+<area shape="rect" id="Node000026" title=" " alt="" coords="1682,78,1733,103"/>
+<area shape="poly" id="edge28_Node000001_Node000026" title=" " alt="" coords="1333,27,1487,45,1669,78,1664,78,1487,50,1333,32"/>
+<area shape="rect" id="Node000027" title=" " alt="" coords="1756,78,1877,103"/>
+<area shape="poly" id="edge29_Node000001_Node000027" title=" " alt="" coords="1333,28,1744,77,1739,78,1333,33"/>
+<area shape="rect" id="Node000028" title=" " alt="" coords="1900,78,1976,103"/>
+<area shape="poly" id="edge30_Node000001_Node000028" title=" " alt="" coords="1333,22,1583,40,1732,55,1887,78,1882,78,1732,60,1582,45,1333,27"/>
+<area shape="rect" id="Node000003" href="$IClipboard_8h.html" title=" " alt="" coords="259,151,406,175"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="269,101,311,140,306,140,267,106"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="5,151,95,175"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="220,106,99,148,97,143,222,101"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="119,151,234,175"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="245,102,202,143,199,138,240,105"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="437,223,498,248"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="356,173,434,216,429,216,354,178"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="306,223,359,248"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="335,174,335,209,331,206,331,178"/>
+<area shape="rect" id="Node000009" href="$LogLevel_8h.html" title=" " alt="" coords="776,151,913,175"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="717,101,808,144,803,144,716,106"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="911,223,976,248"/>
+<area shape="poly" id="edge13_Node000008_Node000011" title=" " alt="" coords="735,99,853,126,928,149,937,162,943,177,947,210,943,206,938,179,933,165,924,153,852,131,734,104"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="632,151,671,175"/>
+<area shape="poly" id="edge11_Node000008_Node000012" title=" " alt="" coords="687,102,667,139,664,135,683,105"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="695,151,752,175"/>
+<area shape="poly" id="edge12_Node000008_Node000013" title=" " alt="" coords="698,101,714,138,709,136,695,106"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="810,223,879,248"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="847,174,847,210,843,206,843,178"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="862,173,917,215,912,213,860,178"/>
+<area shape="poly" id="edge17_Node000014_Node000003" title=" " alt="" coords="491,102,379,147,377,142,486,104"/>
+<area shape="rect" id="Node000015" href="$ClipboardTypes_8h.html" title=" " alt="" coords="430,151,608,175"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="521,101,522,137,517,134,518,105"/>
+<area shape="poly" id="edge16_Node000015_Node000004" title=" " alt="" coords="513,175,486,213,483,209,508,177"/>
+</map>
