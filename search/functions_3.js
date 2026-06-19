@@ -12,7 +12,7 @@ var searchData=
   ['checkstarted_9',['checkStarted',['../classMSWindowsScreenSaver.html#ae9da0c24bfe31efcafb80cc3743a268e',1,'MSWindowsScreenSaver']]],
   ['chunk_10',['Chunk',['../classChunk.html#a17d6a5e6e4c6b8924ac0cb86afd71eaf',1,'Chunk::Chunk(size_t size)'],['../classChunk.html#a698770d828a0a5b98250ce52a8576f4c',1,'Chunk::Chunk(Chunk const &amp;)=delete'],['../classChunk.html#a683aa01f907694ba800136f440a97f29',1,'Chunk::Chunk(Chunk &amp;&amp;)=delete']]],
   ['cicccmgetclipboard_11',['CICCCMGetClipboard',['../classXWindowsClipboard_1_1CICCCMGetClipboard.html#a55bb4e001fa57358e90a0b3d7657392f',1,'XWindowsClipboard::CICCCMGetClipboard']]],
-  ['claimclipboard_12',['claimClipboard',['../classdeskflow_1_1PortalRemoteDesktop.html#a61b0efdb58836489d8512d3dc96f697c',1,'deskflow::PortalRemoteDesktop']]],
+  ['claimclipboard_12',['claimClipboard',['../classdeskflow_1_1PortalRemoteDesktop.html#a334e6be1efeda9ed721c6bc0751ce173',1,'deskflow::PortalRemoteDesktop']]],
   ['claimownership_13',['claimOwnership',['../classdeskflow_1_1PortalClipboard.html#aba47bfee97dae8314750a707724cb1af',1,'deskflow::PortalClipboard']]],
   ['cleanup_14',['cleanup',['../classdeskflow_1_1gui_1_1CoreProcess.html#aa9f5fda4469cd9cb57613d1b6cd940b2',1,'deskflow::gui::CoreProcess::cleanup()'],['../classMSWindowsHook.html#a58dd06a7cb8e4f102b1f39278bc645d8',1,'MSWindowsHook::cleanup()']]],
   ['cleanupserver_15',['cleanupServer',['../classServerApp.html#a9abb6e6b661616a53a5804a57f49f97e',1,'ServerApp']]],

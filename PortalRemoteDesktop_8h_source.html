@@ -28,7 +28,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="deskflow-logo.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Deskflow<span id="projectnumber">&#160;1.26.0.264</span>
+   <div id="projectname">Deskflow<span id="projectnumber">&#160;1.26.0.285</span>
    </div>
    <div id="projectbrief">Keyboard and mouse sharing utility</div>
   </td>
@@ -120,7 +120,7 @@ $(function(){initNavTree('PortalRemoteDesktop_8h_source.html','',''); });
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <a class="code hl_function" href="classdeskflow_1_1PortalRemoteDesktop.html#a36c37487ace03a9c05cc404cfe84451e">PortalRemoteDesktop</a>(<a class="code hl_class" href="classdeskflow_1_1EiScreen.html">EiScreen</a> *screen, <a class="code hl_class" href="classIEventQueue.html">IEventQueue</a> *events);</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <a class="code hl_function" href="classdeskflow_1_1PortalRemoteDesktop.html#a3fa2db4b278995b2478146e9a2b23942">~PortalRemoteDesktop</a>();</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classdeskflow_1_1PortalRemoteDesktop.html#a61b0efdb58836489d8512d3dc96f697c">claimClipboard</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classdeskflow_1_1PortalRemoteDesktop.html#a334e6be1efeda9ed721c6bc0751ce173">claimClipboard</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">private</span>:</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <span class="keywordtype">void</span> glibThread(<span class="keyword">const</span> <span class="keywordtype">void</span> *);</div>
@@ -129,8 +129,8 @@ $(function(){initNavTree('PortalRemoteDesktop_8h_source.html','',''); });
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keywordtype">void</span> handleInitSession(GObject *<span class="keywordtype">object</span>, GAsyncResult *res);</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <span class="keywordtype">void</span> handleSessionStarted(GObject *<span class="keywordtype">object</span>, GAsyncResult *res);</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keywordtype">void</span> handleSessionClosed(XdpSession *session);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  <span class="keywordtype">void</span> handleSelectionTransfer(XdpSession *session, <span class="keyword">const</span> <span class="keywordtype">char</span> *mimeType, uint32_t serial);</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  <span class="keywordtype">void</span> handleSelectionOwnerChanged(XdpSession *session, <span class="keywordtype">char</span> **mimeTypes, gboolean isOwner);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  <span class="keywordtype">void</span> handleSelectionTransfer(XdpSession *session, <span class="keyword">const</span> <span class="keywordtype">char</span> *mimeType, uint32_t serial) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  <span class="keywordtype">void</span> handleSelectionOwnerChanged(XdpSession *session, <span class="keywordtype">char</span> **mimeTypes, gboolean isOwner) <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keywordtype">void</span> reconnect(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="ArchNetworkWinsock_8cpp.html#ab81cb286ad3395f720d8b4e645596749">timeout</a> = 1000);</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> handleSessionClosedCallback(XdpSession *session, gpointer <a class="code hl_variable" href="ArchNetworkWinsock_8cpp.html#aa36d05423b2dd8f3c8296093b4674b63">data</a>)</div>
@@ -175,9 +175,9 @@ $(function(){initNavTree('PortalRemoteDesktop_8h_source.html','',''); });
 <div class="ttc" id="aclassIEventQueue_html"><div class="ttname"><a href="classIEventQueue.html">IEventQueue</a></div><div class="ttdoc">Event queue interface.</div><div class="ttdef"><b>Definition</b> IEventQueue.h:29</div></div>
 <div class="ttc" id="aclassThread_html"><div class="ttname"><a href="classThread.html">Thread</a></div><div class="ttdoc">Thread handle.</div><div class="ttdef"><b>Definition</b> Thread.h:33</div></div>
 <div class="ttc" id="aclassdeskflow_1_1EiScreen_html"><div class="ttname"><a href="classdeskflow_1_1EiScreen.html">deskflow::EiScreen</a></div><div class="ttdoc">Implementation of IPlatformScreen for X11.</div><div class="ttdef"><b>Definition</b> EiScreen.h:36</div></div>
+<div class="ttc" id="aclassdeskflow_1_1PortalRemoteDesktop_html_a334e6be1efeda9ed721c6bc0751ce173"><div class="ttname"><a href="classdeskflow_1_1PortalRemoteDesktop.html#a334e6be1efeda9ed721c6bc0751ce173">deskflow::PortalRemoteDesktop::claimClipboard</a></div><div class="ttdeci">void claimClipboard() const</div><div class="ttdef"><b>Definition</b> PortalRemoteDesktop.cpp:222</div></div>
 <div class="ttc" id="aclassdeskflow_1_1PortalRemoteDesktop_html_a36c37487ace03a9c05cc404cfe84451e"><div class="ttname"><a href="classdeskflow_1_1PortalRemoteDesktop.html#a36c37487ace03a9c05cc404cfe84451e">deskflow::PortalRemoteDesktop::PortalRemoteDesktop</a></div><div class="ttdeci">PortalRemoteDesktop(EiScreen *screen, IEventQueue *events)</div><div class="ttdef"><b>Definition</b> PortalRemoteDesktop.cpp:21</div></div>
 <div class="ttc" id="aclassdeskflow_1_1PortalRemoteDesktop_html_a3fa2db4b278995b2478146e9a2b23942"><div class="ttname"><a href="classdeskflow_1_1PortalRemoteDesktop.html#a3fa2db4b278995b2478146e9a2b23942">deskflow::PortalRemoteDesktop::~PortalRemoteDesktop</a></div><div class="ttdeci">~PortalRemoteDesktop()</div><div class="ttdef"><b>Definition</b> PortalRemoteDesktop.cpp:34</div></div>
-<div class="ttc" id="aclassdeskflow_1_1PortalRemoteDesktop_html_a61b0efdb58836489d8512d3dc96f697c"><div class="ttname"><a href="classdeskflow_1_1PortalRemoteDesktop.html#a61b0efdb58836489d8512d3dc96f697c">deskflow::PortalRemoteDesktop::claimClipboard</a></div><div class="ttdeci">void claimClipboard()</div><div class="ttdef"><b>Definition</b> PortalRemoteDesktop.cpp:222</div></div>
 <div class="ttc" id="anamespacedeskflow_html"><div class="ttname"><a href="namespacedeskflow.html">deskflow</a></div><div class="ttdef"><b>Definition</b> DaemonApp.h:18</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
