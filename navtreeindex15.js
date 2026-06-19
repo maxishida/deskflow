@@ -1,8 +1,5 @@
 var NAVTREEINDEX15 =
 {
-"classSettingsDialog.html#aa5b8beee34cdf30792233744634512ee":[6,0,211,2],
-"classSettingsDialog.html#afc75245bbf56325380e8096c6dbe76c0":[6,0,211,0],
-"classSimpleEventQueueBuffer.html":[6,0,212],
 "classSimpleEventQueueBuffer.html#a1660098f79ed1c822ff0f8680e04da6a":[6,0,212,8],
 "classSimpleEventQueueBuffer.html#a1a95764f38fa13112b303ff6eb0c3e44":[6,0,212,3],
 "classSimpleEventQueueBuffer.html#a2c01276cbb3afc0a8772e967e6da5d0f":[6,0,212,5],
@@ -249,5 +246,8 @@ var NAVTREEINDEX15 =
 "classUnknownClientException.html#ab4a8bc47fd62951e6f7c1cdc325a5b09":[6,0,243,3],
 "classUnknownClientException.html#ac7609989daccff293c204c39204fd954":[6,0,243,1],
 "classUnknownClientException.html#ad2020a088749677f2e636cba876a23d0":[6,0,243,0],
-"classUnknownClientException.html#ae89842e669a44aaa2cd0a882d8a7dbdf":[6,0,243,2]
+"classUnknownClientException.html#ae89842e669a44aaa2cd0a882d8a7dbdf":[6,0,243,2],
+"classVersionChecker.html":[6,0,244],
+"classVersionChecker.html#a1fc73b7fe6ac155ed9a69fb91315d56a":[6,0,244,2],
+"classVersionChecker.html#a39ccb925a6aab949adc6248bda078293":[6,0,244,0]
 };

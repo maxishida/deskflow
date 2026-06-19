@@ -1,7 +1,9 @@
 var structSettings_1_1Server =
 [
+    [ "ClipboardSize", "structSettings_1_1Server.html#ab3368d47d97816afafbba3db5071ff35", null ],
     [ "DefaultLockToComputerState", "structSettings_1_1Server.html#a6f083fd5c1a8b740729a1f18fa90a65d", null ],
     [ "DisableLockToComputer", "structSettings_1_1Server.html#ae8dce7a9e20e27d87babab5dd2981b4c", null ],
+    [ "EnableClipboard", "structSettings_1_1Server.html#aeb1c7a58014ce4aa19d83190236c957a", null ],
     [ "EnableHeatbeat", "structSettings_1_1Server.html#ad6416ae75de1587af98610274943c18e", null ],
     [ "EnableSwitchDelay", "structSettings_1_1Server.html#a7a470669189671df13aceb4c749dfa62", null ],
     [ "EnableSwitchDoubleTap", "structSettings_1_1Server.html#af20eb9adccdef8015847b776d03c438e", null ],

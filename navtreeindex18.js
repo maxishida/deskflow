@@ -1,8 +1,5 @@
 var NAVTREEINDEX18 =
 {
-"classdeskflow_1_1KeyMap.html#aa20482dc7cf49a36c89397da1d3001ec":[6,0,0,7,9],
-"classdeskflow_1_1KeyMap.html#aa22a6d7a665c36d1f4fb04925918f309":[5,0,0,8,34],
-"classdeskflow_1_1KeyMap.html#aa22a6d7a665c36d1f4fb04925918f309":[6,0,0,7,34],
 "classdeskflow_1_1KeyMap.html#aa80f9c7cc6e58ef0949f30bc7742be46":[5,0,0,8,25],
 "classdeskflow_1_1KeyMap.html#aa80f9c7cc6e58ef0949f30bc7742be46":[6,0,0,7,25],
 "classdeskflow_1_1KeyMap.html#abffaa0f00b4408c26c4be014517c91d6":[5,0,0,8,13],
@@ -249,5 +246,8 @@ var NAVTREEINDEX18 =
 "classdeskflow_1_1core_1_1ipc_1_1IpcServer.html#a9e3f5a0f85e589bbd0d047b6b87955ca":[6,0,0,0,0,2,1],
 "classdeskflow_1_1core_1_1ipc_1_1IpcServer.html#ac177eb3a1687b1e78589d8b6910a2bdc":[5,0,0,0,0,2,9],
 "classdeskflow_1_1core_1_1ipc_1_1IpcServer.html#ac177eb3a1687b1e78589d8b6910a2bdc":[6,0,0,0,0,2,9],
-"classdeskflow_1_1gui_1_1CoreProcess.html":[5,0,0,4,4]
+"classdeskflow_1_1gui_1_1CoreProcess.html":[5,0,0,4,4],
+"classdeskflow_1_1gui_1_1CoreProcess.html":[6,0,0,3,2],
+"classdeskflow_1_1gui_1_1CoreProcess.html#a0019841345b08a36b50a172c5e2bf4bf":[5,0,0,4,4,18],
+"classdeskflow_1_1gui_1_1CoreProcess.html#a0019841345b08a36b50a172c5e2bf4bf":[6,0,0,3,2,18]
 };

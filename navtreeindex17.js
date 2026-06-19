@@ -1,8 +1,5 @@
 var NAVTREEINDEX17 =
 {
-"classXWindowsUtil.html#aa225a3a10a43d139294773550eb65840":[6,0,260,7],
-"classXWindowsUtil.html#aca62fbe907ff6c95b6081258b10f3f0f":[6,0,260,4],
-"classXWindowsUtil.html#acd39bfb02176fa6028247ffbcbab3b6f":[6,0,260,9],
 "classXWindowsUtil.html#af24dc03672e63abbebd9730fd6b35e07":[6,0,260,8],
 "classXWindowsUtil.html#af63751ea085ff9852a68f309dccdae22":[6,0,260,6],
 "classXWindowsUtil_1_1ErrorLock.html":[6,0,260,0],
@@ -249,5 +246,8 @@ var NAVTREEINDEX17 =
 "classdeskflow_1_1KeyMap.html#a96ff8c796feab9da3d8ba488ddd49a0a":[6,0,0,7,30],
 "classdeskflow_1_1KeyMap.html#a9c17f533313debc42b773f6d37fa1cd9":[5,0,0,8,4],
 "classdeskflow_1_1KeyMap.html#a9c17f533313debc42b773f6d37fa1cd9":[6,0,0,7,4],
-"classdeskflow_1_1KeyMap.html#aa20482dc7cf49a36c89397da1d3001ec":[5,0,0,8,9]
+"classdeskflow_1_1KeyMap.html#aa20482dc7cf49a36c89397da1d3001ec":[5,0,0,8,9],
+"classdeskflow_1_1KeyMap.html#aa20482dc7cf49a36c89397da1d3001ec":[6,0,0,7,9],
+"classdeskflow_1_1KeyMap.html#aa22a6d7a665c36d1f4fb04925918f309":[5,0,0,8,34],
+"classdeskflow_1_1KeyMap.html#aa22a6d7a665c36d1f4fb04925918f309":[6,0,0,7,34]
 };

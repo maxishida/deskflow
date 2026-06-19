@@ -1,8 +1,5 @@
 var NAVTREEINDEX16 =
 {
-"classVersionChecker.html":[6,0,244],
-"classVersionChecker.html#a1fc73b7fe6ac155ed9a69fb91315d56a":[6,0,244,2],
-"classVersionChecker.html#a39ccb925a6aab949adc6248bda078293":[6,0,244,0],
 "classVersionChecker.html#a50c74a07497c4b2bf506f50647361472":[6,0,244,3],
 "classVersionChecker.html#acbfe2ec8122ff39fb65b67a014b2f855":[6,0,244,1],
 "classXDGKeyUtil.html":[6,0,246],
@@ -249,5 +246,8 @@ var NAVTREEINDEX16 =
 "classXWindowsUtil.html#a09c34924bbd6eb39f555210a31f2369b":[6,0,260,2],
 "classXWindowsUtil.html#a29f63609eb6b5e3565ab4cdb67f6e3e9":[6,0,260,5],
 "classXWindowsUtil.html#a709f164a95f839252d36c21b08005e60":[6,0,260,3],
-"classXWindowsUtil.html#a9abcaf0404f31a6ba9cf9ba93709583a":[6,0,260,1]
+"classXWindowsUtil.html#a9abcaf0404f31a6ba9cf9ba93709583a":[6,0,260,1],
+"classXWindowsUtil.html#aa225a3a10a43d139294773550eb65840":[6,0,260,7],
+"classXWindowsUtil.html#aca62fbe907ff6c95b6081258b10f3f0f":[6,0,260,4],
+"classXWindowsUtil.html#acd39bfb02176fa6028247ffbcbab3b6f":[6,0,260,9]
 };
