@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['screen_0',['Screen',['../classdeskflow_1_1Screen.html',1,'deskflow::Screen'],['../classScreen.html',1,'Screen']]],
+  ['screen_0',['Screen',['../classdeskflow_1_1Screen.html',1,'deskflow::Screen'],['../classScreen.html',1,'Screen'],['../structSettings_1_1Screen.html',1,'Settings::Screen']]],
   ['screenconfig_1',['ScreenConfig',['../classScreenConfig.html',1,'']]],
   ['screenconnectedcondition_2',['ScreenConnectedCondition',['../classInputFilter_1_1ScreenConnectedCondition.html',1,'InputFilter']]],
   ['screenconnectedinfo_3',['ScreenConnectedInfo',['../classServer_1_1ScreenConnectedInfo.html',1,'Server']]],

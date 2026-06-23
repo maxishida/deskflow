@@ -7,6 +7,7 @@ var classSettings =
     [ "Log", "structSettings_1_1Log.html", "structSettings_1_1Log" ],
     [ "Security", "structSettings_1_1Security.html", "structSettings_1_1Security" ],
     [ "Server", "structSettings_1_1Server.html", "structSettings_1_1Server" ],
+    [ "Screen", "structSettings_1_1Screen.html", "structSettings_1_1Screen" ],
     [ "CoreMode", "classSettings.html#a871632dd31afbacff3eb0a6c3e0d63bf", [
       [ "None", "classSettings.html#a871632dd31afbacff3eb0a6c3e0d63bfa928ed0ea45cdd0bb91c21da315112b98", null ],
       [ "Client", "classSettings.html#a871632dd31afbacff3eb0a6c3e0d63bfac9b7a86f41949562eed74c335af65640", null ],
@@ -25,6 +26,7 @@ var classSettings =
     [ "networkProtocol", "classSettings.html#a29924315919d2728c98ac610092e8922", null ],
     [ "portableSettingsFile", "classSettings.html#a5e492f42c603dcc42007ae7b34c04a83", null ],
     [ "proxy", "classSettings.html#a6debf0cebe43970f836cd1969ded08e9", null ],
+    [ "removeUnknownScreens", "classSettings.html#a2f20b188759725862c9f87150cdd36ab", null ],
     [ "restoreDefaultSettings", "classSettings.html#aa6e367eea7196300fc008ca44c727a92", null ],
     [ "save", "classSettings.html#ae251f1cdec2bce2dbbf133c18550888c", null ],
     [ "serverConfigFile", "classSettings.html#ace87ffc019dee661124504049eae06c9", null ],
@@ -38,6 +40,7 @@ var classSettings =
     [ "tlsDir", "classSettings.html#a565f262c5b1781981383661e6195a336", null ],
     [ "tlsTrustedClientsDb", "classSettings.html#a553d33cac9d4eaf1abec9aefd4b0db3e", null ],
     [ "tlsTrustedServersDb", "classSettings.html#a7be5d45437cb22c436eb8b9f5dcf9b85", null ],
+    [ "validGroups", "classSettings.html#a2f78221af9c7d251c236fae13aa65007", null ],
     [ "validKeys", "classSettings.html#a7f9698fa8a82c0b3b9afe6f560ade6a6", null ],
     [ "value", "classSettings.html#a4442c59d0afdc1ef9e697d2cbf429148", null ],
     [ "SystemDir", "classSettings.html#ad3ba2f3025c98073226c0d896158ad17", null ],

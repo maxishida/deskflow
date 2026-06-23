@@ -28,7 +28,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="deskflow-logo.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Deskflow<span id="projectnumber">&#160;1.26.0.288</span>
+   <div id="projectname">Deskflow<span id="projectnumber">&#160;1.26.0.291</span>
    </div>
    <div id="projectbrief">Keyboard and mouse sharing utility</div>
   </td>
@@ -126,6 +126,7 @@ Classes</h2></td></tr>
 <tr class="memitem:Log" id="r_Log"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structSettings_1_1Log.html">Log</a></td></tr>
 <tr class="memitem:Security" id="r_Security"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structSettings_1_1Security.html">Security</a></td></tr>
 <tr class="memitem:Server" id="r_Server"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structSettings_1_1Server.html">Server</a></td></tr>
+<tr class="memitem:Screen" id="r_Screen"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structSettings_1_1Screen.html">Screen</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -165,7 +166,9 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a29924315919d2728c98ac610092e8922" id="r_a29924315919d2728c98ac610092e8922"><td class="memItemLeft">static <a class="el" href="NetworkProtocol_8h.html#a64645c414bdb6cc72fd76678220a628e">NetworkProtocol</a>&#160;</td><td class="memItemRight"><a class="el" href="#a29924315919d2728c98ac610092e8922">networkProtocol</a> ()</td></tr>
 <tr class="memitem:ae251f1cdec2bce2dbbf133c18550888c" id="r_ae251f1cdec2bce2dbbf133c18550888c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae251f1cdec2bce2dbbf133c18550888c">save</a> (bool emitSaving=true)</td></tr>
 <tr class="memitem:a7f9698fa8a82c0b3b9afe6f560ade6a6" id="r_a7f9698fa8a82c0b3b9afe6f560ade6a6"><td class="memItemLeft">static QStringList&#160;</td><td class="memItemRight"><a class="el" href="#a7f9698fa8a82c0b3b9afe6f560ade6a6">validKeys</a> ()</td></tr>
+<tr class="memitem:a2f78221af9c7d251c236fae13aa65007" id="r_a2f78221af9c7d251c236fae13aa65007"><td class="memItemLeft">static QStringList&#160;</td><td class="memItemRight"><a class="el" href="#a2f78221af9c7d251c236fae13aa65007">validGroups</a> ()</td></tr>
 <tr class="memitem:a5e492f42c603dcc42007ae7b34c04a83" id="r_a5e492f42c603dcc42007ae7b34c04a83"><td class="memItemLeft">static QString&#160;</td><td class="memItemRight"><a class="el" href="#a5e492f42c603dcc42007ae7b34c04a83">portableSettingsFile</a> ()</td></tr>
+<tr class="memitem:a2f20b188759725862c9f87150cdd36ab" id="r_a2f20b188759725862c9f87150cdd36ab"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2f20b188759725862c9f87150cdd36ab">removeUnknownScreens</a> (const QStringList &amp;knownScreens)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -426,6 +429,31 @@ Static Public Attributes</h2></td></tr>
           <td class="memname"><a class="el" href="classQSettingsProxy.html">QSettingsProxy</a> &amp; Settings::proxy </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2f20b188759725862c9f87150cdd36ab" name="a2f20b188759725862c9f87150cdd36ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f20b188759725862c9f87150cdd36ab">&#9670;&#160;</a></span>removeUnknownScreens()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Settings::removeUnknownScreens </td>
+          <td>(</td>
+          <td class="paramtype">const QStringList &amp;</td>          <td class="paramname"><span class="paramname"><em>knownScreens</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -753,6 +781,31 @@ Static Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">QString Settings::tlsTrustedServersDb </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2f78221af9c7d251c236fae13aa65007" name="a2f78221af9c7d251c236fae13aa65007"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f78221af9c7d251c236fae13aa65007">&#9670;&#160;</a></span>validGroups()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QStringList Settings::validGroups </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>

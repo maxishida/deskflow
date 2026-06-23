@@ -7,5 +7,6 @@ var Settings_8h =
     [ "Settings::Gui", "structSettings_1_1Gui.html", "structSettings_1_1Gui" ],
     [ "Settings::Log", "structSettings_1_1Log.html", "structSettings_1_1Log" ],
     [ "Settings::Security", "structSettings_1_1Security.html", "structSettings_1_1Security" ],
-    [ "Settings::Server", "structSettings_1_1Server.html", "structSettings_1_1Server" ]
+    [ "Settings::Server", "structSettings_1_1Server.html", "structSettings_1_1Server" ],
+    [ "Settings::Screen", "structSettings_1_1Screen.html", "structSettings_1_1Screen" ]
 ];

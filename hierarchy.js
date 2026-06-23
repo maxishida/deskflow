@@ -448,6 +448,7 @@ var hierarchy =
       ] ],
       [ "DisplayInvalidException", "classDisplayInvalidException.html", null ]
     ] ],
+    [ "Settings::Screen", "structSettings_1_1Screen.html", null ],
     [ "ScreenConfig", "classScreenConfig.html", [
       [ "Screen", "classScreen.html", null ],
       [ "ServerConfig", "classServerConfig.html", null ]

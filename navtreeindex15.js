@@ -1,5 +1,7 @@
 var NAVTREEINDEX15 =
 {
+"classSimpleEventQueueBuffer.html#a71d5d9347ce17280b77e220ffcaaf79b":[6,0,212,10],
+"classSimpleEventQueueBuffer.html#a7dc62f3f8e4e1124013553979e3d4a24":[6,0,212,1],
 "classSimpleEventQueueBuffer.html#aad569290d8fc2f59d2974ab61291e2e0":[6,0,212,0],
 "classSimpleEventQueueBuffer.html#ade5199c5ee076af38f45533ac1c3c0d4":[6,0,212,6],
 "classSimpleEventQueueBuffer.html#af20926ec41631f61963675355fe8b3c6":[6,0,212,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX15 =
 "classXDGKeyUtil.html":[6,0,246],
 "classXDGKeyUtil.html#a4c2f8d42050b721ad1868ebd338e3cf9":[6,0,246,0],
 "classXDGKeyUtil.html#a5eacc1972537b408537c4fb82b1c02f2":[6,0,246,1],
-"classXDGPowerManager.html":[6,0,247],
-"classXDGPowerManager.html#a009cda95efbd43dee43959bc79a2b5c9":[6,0,247,6],
-"classXDGPowerManager.html#a3643df54ce745f4e1fbc9ab32fbe2292":[6,0,247,2]
+"classXDGPowerManager.html":[6,0,247]
 };

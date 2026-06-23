@@ -28,7 +28,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="deskflow-logo.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Deskflow<span id="projectnumber">&#160;1.26.0.288</span>
+   <div id="projectname">Deskflow<span id="projectnumber">&#160;1.26.0.291</span>
    </div>
    <div id="projectbrief">Keyboard and mouse sharing utility</div>
   </td>
@@ -128,12 +128,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:af1b8d1b689844f359188f141cba80af3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all screens.  <br /></td></tr>
 <tr class="memitem:a8ad1988b58739baf7de06fc8e48bc10d" id="r_a8ad1988b58739baf7de06fc8e48bc10d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8ad1988b58739baf7de06fc8e48bc10d">addAlias</a> (const std::string &amp;canonical, const std::string &amp;alias)</td></tr>
 <tr class="memdesc:a8ad1988b58739baf7de06fc8e48bc10d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add alias.  <br /></td></tr>
-<tr class="memitem:a981d5963616548b2574a596fb5c7ec44" id="r_a981d5963616548b2574a596fb5c7ec44"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a981d5963616548b2574a596fb5c7ec44">removeAlias</a> (const std::string &amp;alias)</td></tr>
-<tr class="memdesc:a981d5963616548b2574a596fb5c7ec44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove alias.  <br /></td></tr>
-<tr class="memitem:a97b5ef1f709925c28495770f2b0d69ef" id="r_a97b5ef1f709925c28495770f2b0d69ef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a97b5ef1f709925c28495770f2b0d69ef">removeAliases</a> (const std::string &amp;canonical)</td></tr>
-<tr class="memdesc:a97b5ef1f709925c28495770f2b0d69ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove aliases.  <br /></td></tr>
-<tr class="memitem:a248518f5fa6ff20cffa2879c4b4da1cd" id="r_a248518f5fa6ff20cffa2879c4b4da1cd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a248518f5fa6ff20cffa2879c4b4da1cd">removeAllAliases</a> ()</td></tr>
-<tr class="memdesc:a248518f5fa6ff20cffa2879c4b4da1cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all aliases.  <br /></td></tr>
 <tr class="memitem:aa6f48b0743e57ebcc390e378b8910c20" id="r_aa6f48b0743e57ebcc390e378b8910c20"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa6f48b0743e57ebcc390e378b8910c20">connect</a> (const std::string &amp;srcName, <a class="el" href="DirectionTypes_8h.html#a5d16bedaff50120f1b7fc0b264d62da6">Direction</a> srcSide, float srcStart, float srcEnd, const std::string &amp;dstName, float dstStart, float dstEnd)</td></tr>
 <tr class="memdesc:aa6f48b0743e57ebcc390e378b8910c20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connect screens.  <br /></td></tr>
 <tr class="memitem:a985f1a015ede854e3a9e4f5f30d3b05c" id="r_a985f1a015ede854e3a9e4f5f30d3b05c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a985f1a015ede854e3a9e4f5f30d3b05c">disconnect</a> (const std::string &amp;srcName, <a class="el" href="DirectionTypes_8h.html#a5d16bedaff50120f1b7fc0b264d62da6">Direction</a> srcSide)</td></tr>
@@ -973,66 +967,6 @@ accessors</h2></td></tr>
 
 <p>Read configuration. </p>
 <p>Reads a configuration from a context. Throws <a class="el" href="classdeskflow_1_1server_1_1ServerConfigReadException.html" title="Configuration stream read exception.">ServerConfigReadException</a> on error and context is unchanged. </p>
-
-</div>
-</div>
-<a id="a981d5963616548b2574a596fb5c7ec44" name="a981d5963616548b2574a596fb5c7ec44"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a981d5963616548b2574a596fb5c7ec44">&#9670;&#160;</a></span>removeAlias()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool deskflow::server::Config::removeAlias </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>alias</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Remove alias. </p>
-<p>Removes an alias for a screen name. It returns false if the alias is unknown or a canonical name, otherwise returns true. </p>
-
-</div>
-</div>
-<a id="a97b5ef1f709925c28495770f2b0d69ef" name="a97b5ef1f709925c28495770f2b0d69ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97b5ef1f709925c28495770f2b0d69ef">&#9670;&#160;</a></span>removeAliases()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool deskflow::server::Config::removeAliases </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>canonical</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Remove aliases. </p>
-<p>Removes all aliases for a canonical screen name. It returns false if the canonical name is unknown, otherwise returns true. </p>
-
-</div>
-</div>
-<a id="a248518f5fa6ff20cffa2879c4b4da1cd" name="a248518f5fa6ff20cffa2879c4b4da1cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a248518f5fa6ff20cffa2879c4b4da1cd">&#9670;&#160;</a></span>removeAllAliases()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void deskflow::server::Config::removeAllAliases </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Remove all aliases. </p>
-<p>This removes all aliases but not the screens. </p>
 
 </div>
 </div>

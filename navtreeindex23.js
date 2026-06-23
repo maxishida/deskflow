@@ -1,9 +1,5 @@
 var NAVTREEINDEX23 =
 {
-"structIArchNetwork_1_1PollEventMask.html":[6,0,105,0],
-"structIArchNetwork_1_1PollEventMask.html#a2a37fe75c8d7a7b0b533ad4a3827a1aa":[6,0,105,0,3],
-"structIArchNetwork_1_1PollEventMask.html#a63c05ada1c4ff3608177a5df753753e2":[6,0,105,0,0],
-"structIArchNetwork_1_1PollEventMask.html#ac5d78f713bee0e3d288def3d5b737911":[6,0,105,0,1],
 "structIArchNetwork_1_1PollEventMask.html#adc3edc69b9ea00a4f6ea46cf7c45b22c":[6,0,105,0,2],
 "structIScreen_1_1ClipboardInfo.html":[6,0,129,0],
 "structIScreen_1_1ClipboardInfo.html#a7738ad80c618ba7007173d8bd0f23969":[6,0,129,0,0],
@@ -74,6 +70,8 @@ var NAVTREEINDEX23 =
 "structSettings_1_1Log.html#a2cf2eda726a37ebbd8bc31dc076dbde1":[6,0,210,4,1],
 "structSettings_1_1Log.html#a8a5b078f91feb4dc4029194a32094481":[6,0,210,4,0],
 "structSettings_1_1Log.html#a8efb7ec5b4a8be2ab406ce3dd8ed5f92":[6,0,210,4,2],
+"structSettings_1_1Screen.html":[6,0,210,7],
+"structSettings_1_1Screen.html#a7f6d73d4aee71304fa149b953fa1a17a":[6,0,210,7,0],
 "structSettings_1_1Security.html":[6,0,210,5],
 "structSettings_1_1Security.html#a304e2acc7f61d45f7396e9f8aca908c7":[6,0,210,5,1],
 "structSettings_1_1Security.html#a6b3caec9e2768a7f5623b0b19e2d7944":[6,0,210,5,0],
