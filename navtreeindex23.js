@@ -1,15 +1,5 @@
 var NAVTREEINDEX23 =
 {
-"structIArchNetwork_1_1PollEventMask.html#adc3edc69b9ea00a4f6ea46cf7c45b22c":[6,0,105,0,2],
-"structIScreen_1_1ClipboardInfo.html":[6,0,129,0],
-"structIScreen_1_1ClipboardInfo.html#a7738ad80c618ba7007173d8bd0f23969":[6,0,129,0,0],
-"structIScreen_1_1ClipboardInfo.html#a90677c6ed442834e74f03f70aca39884":[6,0,129,0,1],
-"structKeyEntry.html":[6,0,136],
-"structKeyEntry.html#a02ebe770c6e8fbcf88c67b4f73493eb7":[6,0,136,0],
-"structKeyEntry.html#afc49b9bb93f34886c09909c6a2a6a32c":[6,0,136,1],
-"structKeyModifierNameMapEntry.html":[6,0,137],
-"structKeyModifierNameMapEntry.html#a589c637305c507e0ac376a0545e813fa":[6,0,137,1],
-"structKeyModifierNameMapEntry.html#ae232c911f35b2236be83ab93888d3e08":[6,0,137,0],
 "structKeyNameMapEntry.html":[6,0,138],
 "structKeyNameMapEntry.html#a20a386e1901cc1f45d400cbac569ea8e":[6,0,138,1],
 "structKeyNameMapEntry.html#ad73cf6b1ded24dbc17ff9d24f331bacc":[6,0,138,0],

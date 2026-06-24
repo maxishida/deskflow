@@ -36,11 +36,6 @@ var classdeskflow_1_1server_1_1Config =
     [ "isValidScreenName", "classdeskflow_1_1server_1_1Config.html#af9e192946df0b469b826fec417cb2dfe", null ],
     [ "operator==", "classdeskflow_1_1server_1_1Config.html#adf44f2c5fb7f5b55f46e48512d866f01", null ],
     [ "read", "classdeskflow_1_1server_1_1Config.html#a3d795f37312809bf15e13e2d6f320d5e", null ],
-    [ "removeAllScreens", "classdeskflow_1_1server_1_1Config.html#af1b8d1b689844f359188f141cba80af3", null ],
-    [ "removeOption", "classdeskflow_1_1server_1_1Config.html#a66ac20dd0186b96969d7b97670ecb995", null ],
-    [ "removeOptions", "classdeskflow_1_1server_1_1Config.html#a2f5a95f3d48dee8a26a8457a51ebea95", null ],
-    [ "removeScreen", "classdeskflow_1_1server_1_1Config.html#acf5bbdff9cc061836a428bce5ec471ff", null ],
-    [ "renameScreen", "classdeskflow_1_1server_1_1Config.html#ac6477961cc61bd1cb9510b6496ef661e", null ],
     [ "setDeskflowAddress", "classdeskflow_1_1server_1_1Config.html#a47b66133f990d5eff49c2385c50972b1", null ],
     [ "operator<<", "classdeskflow_1_1server_1_1Config.html#a06ac256f027193cfd76891134e19fe7d", null ],
     [ "operator>>", "classdeskflow_1_1server_1_1Config.html#afaeac95072fceeeff1b2b0e327234ebe", null ]
